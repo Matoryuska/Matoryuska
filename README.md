@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- BANNER SUPERIOR ANIMADO (Estilo Wave / Dark Anime) -->
-  <img src="https://i.pinimg.com/736x/b7/7d/19/b77d19b6338aef2313bd380fcefa2d43.jpg" width="50%" alt="Matoryuska Banner" />
+  <img src="https://i.pinimg.com/736x/b7/7d/19/b77d19b6338aef2313bd380fcefa2d43.jpg" width="70%" alt="Matoryuska Banner" />
 
   <!-- FUENTE BONITA ANIMADA (Typing SVG) -->
   <a href="https://github.com/Matoryuska">
