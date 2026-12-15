@@ -1,8 +1,8 @@
 <div align="center">
 
-# `gretheen@bumblebee`
+# `Matoryuska`
 
-<p>CachyOS • Linux • Python • Rust & Tauri • Web</p>
+<p>• Linux • Python • Rust & Tauri • Web</p>
 
 <img src="https://img.shields.io/badge/CachyOS-00A8E8?style=for-the-badge&logo=linux&logoColor=white" alt="CachyOS" />
 <img src="https://img.shields.io/badge/KDE_Plasma_6.8-1D99F3?style=for-the-badge&logo=kde&logoColor=white" alt="KDE Plasma" />
@@ -14,7 +14,7 @@
 
 ---
 
-### 🖥️ System Fetch (`fastfetch`)
+### FastFetch
 
 <details open>
 <summary><b>Ver salida de fastfetch</b></summary>
