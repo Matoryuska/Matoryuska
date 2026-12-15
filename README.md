@@ -5,7 +5,7 @@
 
   <!-- FUENTE BONITA ANIMADA (Typing SVG) -->
   <a href="https://github.com/Matoryuska">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=BB9AF7&center=true&vCenter=true&width=500&lines=gretheen%40bumblebee+~%24;Desarrollador+Python+%26+Rust;Entusiasta+de+la+Tecnologia+%26" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=BB9AF7&center=true&vCenter=true&width=500&lines=gretheen%40bumblebee+~%24;Desarrollador+Entusiaste;Entusiasta+de+la+Tecnologia+%26" alt="Typing SVG" />
   </a>
 
   <br/>
