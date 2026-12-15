@@ -51,20 +51,3 @@ __J  _   _.     >-'  )._.   |-'              Kern -> Linux 7.3.8-1-cachyos
       \ (  `\                              └────────────────────────────────────────────────────────┘
        `.\                                   ● ● ● ● ● ● ● ●
 
----
-
-<table>
-  <tr>
-    <td width="240" align="center" valign="middle">
-      <img src="https://i.pinimg.com/736x/3a/4b/11/3a4b116a182340ba83dd13cf6fa58c43.jpg" width="220" alt="Anime art" />
-    </td>
-    <td valign="middle">
-
-```text
-gretheen@github
------------------------------------------------
-󰍹 CachyOS + KDE Plasma 6 (Wayland)
- Python • Rust • Web
-󰑴 asciivideo •  • Matoryuska_Dev
-󰓓 Osu! • Touhou • TF2 • ZZZ
-♪ Aguante Linux!!!
