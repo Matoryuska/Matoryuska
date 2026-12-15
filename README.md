@@ -1,7 +1,9 @@
 <div align="center">
 
+  <!-- BANNER SUPERIOR ANIMADO (Estilo Wave / Dark Anime) -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=200&section=header&text=Matoryuska&fontSize=65&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=CachyOS%20%E2%80%A2%20Linux%20%E2%80%A2%20Python%20%E2%80%A2%20Rust%20%26%20Tauri&descAlignY=60&descSize=18" width="100%" alt="Matoryuska Banner" />
 
+  <!-- FUENTE BONITA ANIMADA (Typing SVG) -->
   <a href="https://github.com/Matoryuska">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=BB9AF7&center=true&vCenter=true&width=500&lines=gretheen%40bumblebee+~%24;Desarrollador+Python+%26+Rust;Entusiasta+de+Linux+%26+Anime" alt="Typing SVG" />
   </a>
